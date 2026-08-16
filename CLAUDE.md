@@ -37,7 +37,7 @@ If the user wants something checked in the actual browser/wp-admin UI, ask them 
 
 ## Git
 
-Not a git repo yet as of 2026-08-16. A GitHub push is planned soon. When that comes up, ask which of the two copies becomes the git root (Desktop is the natural pick) rather than assuming — the other copy would then need either regular syncing or a `.gitignore`.
+Desktop is the git root (confirmed 2026-08-16). Remote `origin` → https://github.com/TheoSfak/Woo-TrackMate-GR.git, branch `main`. The htdocs copy stays a plain synced folder, not a clone — keep syncing it manually as described above, don't `git init` it too.
 
 ## Current state
 
