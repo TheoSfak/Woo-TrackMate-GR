@@ -7,11 +7,13 @@ Tested up to: 7.0.4
 Requires PHP: 7.4
 WC requires at least: 7.0
 WC tested up to: 11.0
-Stable tag: 1.1.0
+Stable tag: 0.8.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 Order tracking for WooCommerce with built-in Greek courier integrations, custom carriers, tracking emails, a customer tracking page, webhooks, and CSV import/export.
+
+**This is a beta release.** Please try it on a staging site before running it on a live store, and report any issues on GitHub.
 
 == Description ==
 
@@ -36,10 +38,12 @@ Order tracking for WooCommerce with built-in Greek courier integrations, custom 
 
 == Changelog ==
 
-= 1.1.0 =
-* Added COD Reconciliation: import a courier's cash-on-delivery settlement CSV, auto-match it to orders by tracking number, and flag each as Settled or Differs against the order total.
-* Added an optional setting to auto-mark a tracking entry as Delivered when its COD reconciliation is Settled.
-* Added a COD status badge to the tracking list on the order screen.
-
-= 1.0.0 =
-* Initial release.
+= 0.8.0 =
+* Initial public beta release.
+* Order- and item-level tracking, added from the order screen or the orders list, with optional customer email notification.
+* 6 built-in Greek couriers (ACS, Γενική Ταχυδρομική, ΕΛΤΑ Courier, Speedex, Courier Center, Easy Mail) plus custom carriers.
+* Customer tracking page via the `[wtm_track_order]` shortcode, with optional reCAPTCHA v2, plus My Account integration.
+* Secured REST webhook for external tracking status updates.
+* CSV import/export.
+* COD (cash on delivery) reconciliation: import a courier's settlement report and auto-match it against orders by tracking number, flagging each as Settled or Differs.
+* WPML and Polylang compatible, HPOS compatible.

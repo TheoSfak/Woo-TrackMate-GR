@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Woo TrackMate GR
  * Description: Order tracking for WooCommerce with built-in Greek courier integrations, custom carriers, tracking emails, a customer tracking page, webhooks, and CSV import/export.
- * Version: 1.1.0
+ * Version: 0.8.0
  * Author: Theodore Sfakianakis
  * Author URI: https://github.com/TheoSfak
  * Donate link: https://paypal.me/TheodoreSfakianakis
@@ -18,7 +18,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'WTM_VERSION', '1.1.0' );
+define( 'WTM_VERSION', '0.8.0' );
 define( 'WTM_PLUGIN_FILE', __FILE__ );
 define( 'WTM_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'WTM_PLUGIN_URL', plugin_dir_url( __FILE__ ) );

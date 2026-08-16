@@ -1,6 +1,6 @@
 # Woo TrackMate GR
 
-WooCommerce order-tracking plugin for the Greek courier market (ACS, Γενική Ταχυδρομική, ΕΛΤΑ Courier, Speedex, Courier Center, Easy Mail + custom carriers). Manual tracking numbers per order/item, a customer tracking page, tracking emails, a push webhook, CSV import/export, and (as of 1.1.0) COD settlement reconciliation.
+WooCommerce order-tracking plugin for the Greek courier market (ACS, Γενική Ταχυδρομική, ΕΛΤΑ Courier, Speedex, Courier Center, Easy Mail + custom carriers). Manual tracking numbers per order/item, a customer tracking page, tracking emails, a push webhook, CSV import/export, and COD settlement reconciliation.
 
 Zero Composer/external dependencies by design — keep it that way unless explicitly asked to add one.
 
@@ -41,4 +41,4 @@ Desktop is the git root (confirmed 2026-08-16). Remote `origin` → https://gith
 
 ## Current state
 
-Version 1.1.0 (bumped from 1.0.0 when COD Reconciliation shipped — see `readme.txt` changelog for the full history instead of duplicating it here).
+Version 0.8.0 — first public release, marked beta. Earlier internal versions (1.0.0, 1.1.0) existed only during local dev before anything was published, so the changelog in `readme.txt` starts fresh at 0.8.0 rather than showing a version number that appears to regress. Don't resurrect the 1.0.0/1.1.0 numbering — the next release after this one is 0.8.1 or 0.9.0, decided normally from here.
