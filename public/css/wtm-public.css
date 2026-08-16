@@ -1,0 +1,66 @@
+.wtm-tracking-page {
+	max-width: 480px;
+}
+
+.wtm-tracking-page .wtm-field {
+	margin-bottom: 14px;
+}
+
+.wtm-tracking-page label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 4px;
+}
+
+.wtm-tracking-page input[type="text"],
+.wtm-tracking-page input[type="email"] {
+	width: 100%;
+	padding: 8px 10px;
+	box-sizing: border-box;
+}
+
+.wtm-track-error {
+	background: #fbeaea;
+	border: 1px solid #dc3232;
+	color: #7a1a1a;
+	padding: 10px 14px;
+	margin-top: 16px;
+}
+
+.wtm-track-result {
+	margin-top: 24px;
+	padding: 16px;
+	border: 1px solid #ddd;
+}
+
+.wtm-track-entries {
+	list-style: none;
+	margin: 10px 0 0;
+	padding: 0;
+}
+
+.wtm-track-entries li {
+	padding: 10px 0;
+	border-top: 1px solid #eee;
+}
+
+.wtm-track-entries li:first-child {
+	border-top: none;
+}
+
+.wtm-track-entries .button {
+	margin-left: 10px;
+}
+
+.wtm-status-delivered {
+	color: #1a7e30;
+	font-weight: 600;
+}
+
+.wtm-my-account-tracking {
+	margin-top: 30px;
+}
+
+.wtm-my-account-tracking-table .button {
+	white-space: nowrap;
+}

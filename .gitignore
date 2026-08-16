@@ -1,0 +1,14 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies (none currently — kept in case tooling is added later)
+/vendor/
+/node_modules/
+
+# Logs
+*.log

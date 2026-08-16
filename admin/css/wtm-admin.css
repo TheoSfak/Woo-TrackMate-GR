@@ -1,0 +1,207 @@
+.wtm-meta-box .wtm-entries {
+	margin: 0 0 12px;
+	padding: 0;
+	list-style: none;
+}
+
+.wtm-meta-box .wtm-entry {
+	border-bottom: 1px solid #eee;
+	padding: 8px 0;
+}
+
+.wtm-meta-box .wtm-entry:last-child {
+	border-bottom: none;
+}
+
+.wtm-meta-box .wtm-entry-main {
+	display: flex;
+	justify-content: space-between;
+	gap: 6px;
+}
+
+.wtm-meta-box .wtm-entry-meta {
+	color: #666;
+	font-size: 12px;
+	margin-top: 2px;
+}
+
+.wtm-meta-box .wtm-entry-actions {
+	margin-top: 4px;
+}
+
+.wtm-meta-box .wtm-entry-actions .button-link {
+	color: #a00;
+	font-size: 12px;
+	margin-right: 10px;
+}
+
+.wtm-meta-box .wtm-entry-actions .wtm-resend-email {
+	color: #2271b1;
+}
+
+.wtm-meta-box .wtm-no-entries {
+	color: #666;
+	font-style: italic;
+}
+
+.wtm-meta-box .wtm-add-form {
+	border-top: 1px solid #eee;
+	padding-top: 10px;
+}
+
+.wtm-meta-box .wtm-item-checkbox {
+	display: block;
+	font-weight: normal;
+	margin: 4px 0;
+}
+
+.wtm-meta-box .wtm-item-list {
+	margin-left: 16px;
+}
+
+.wtm-meta-box .wtm-form-message {
+	font-size: 12px;
+}
+
+.wtm-meta-box .wtm-form-message.wtm-error {
+	color: #a00;
+}
+
+.wtm-meta-box .wtm-spinner.is-active {
+	visibility: visible;
+	float: none;
+	margin: 0 0 0 6px;
+}
+
+.wtm-status-delivered {
+	color: #1a7e30;
+	font-weight: 600;
+}
+
+.wtm-status-shipped {
+	color: #2271b1;
+}
+
+.column-wtm_tracking .wtm-entries {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	font-size: 12px;
+}
+
+.column-wtm_tracking .wtm-entry-main {
+	display: block;
+}
+
+.wtm-quickadd-toggle {
+	font-size: 12px;
+}
+
+.wtm-quickadd-box {
+	margin-top: 6px;
+	padding: 8px;
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	display: none;
+	min-width: 220px;
+}
+
+.wtm-quickadd-box.is-open {
+	display: block;
+}
+
+.wtm-quickadd-box select,
+.wtm-quickadd-box input[type="text"] {
+	width: 100%;
+	margin-bottom: 6px;
+}
+
+.wtm-settings .wtm-tab-content {
+	background: #fff;
+	padding: 20px;
+	border: 1px solid #dcdcde;
+	border-top: none;
+	max-width: 900px;
+}
+
+.wtm-carrier-row {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 8px 0;
+	border-bottom: 1px solid #eee;
+}
+
+.wtm-carrier-form {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	flex: 1;
+}
+
+.wtm-carrier-form .regular-text {
+	width: 160px;
+}
+
+.wtm-carrier-form .large-text {
+	flex: 1;
+}
+
+.wtm-carrier-slug {
+	color: #666;
+	white-space: nowrap;
+}
+
+.wtm-builtin-badge {
+	color: #666;
+	font-size: 12px;
+	white-space: nowrap;
+}
+
+.wtm-carrier-delete .button-link-delete {
+	white-space: nowrap;
+}
+
+.wtm-cod-badge {
+	font-size: 11px;
+	padding: 1px 6px;
+	border-radius: 3px;
+}
+
+.wtm-cod-settled {
+	background: #eafaf0;
+	color: #1a7e30;
+}
+
+.wtm-cod-differs {
+	background: #fdf2e3;
+	color: #9c6d0e;
+}
+
+.wtm-recon-table td,
+.wtm-recon-table th {
+	vertical-align: middle;
+}
+
+.wtm-recon-pill {
+	display: inline-block;
+	font-size: 12px;
+	padding: 2px 8px;
+	border-radius: 3px;
+	white-space: nowrap;
+}
+
+.wtm-recon-settled {
+	background: #eafaf0;
+	color: #1a7e30;
+}
+
+.wtm-recon-differs {
+	background: #fdf2e3;
+	color: #9c6d0e;
+}
+
+.wtm-recon-pending {
+	background: #f6f7f7;
+	color: #666;
+}
